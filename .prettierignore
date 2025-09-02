@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.vercel/
+.env*
+*.log
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+.DS_Store
+*.min.js
+*.min.css

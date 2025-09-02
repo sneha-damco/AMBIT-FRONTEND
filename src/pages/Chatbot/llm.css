@@ -1,0 +1,32 @@
+.llm-dropdown .MuiOutlinedInput-root {
+  background: #fff;
+  box-shadow: #a39b9b;
+  border-radius: 4px;
+  height: 41px;
+  border: #aaa8a8 1px solid;
+}
+
+.llm-dropdown .MuiOutlinedInput-root:hover {
+  background: #fff;
+  box-shadow: none;
+}
+
+.llm-dropdown .MuiOutlinedInput-notchedOutline {
+  border-color: #ccc; /* or transparent if you want no border */
+}
+
+.llm-dropdown .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #a39b9b; /* optional focus border */
+  box-shadow: none;
+}
+
+.llm-dropdown .MuiSelect-select {
+  padding: 10px;
+  font-size: 14px;
+  color: #000;
+}
+
+.llm-dropdown .MuiSelect-select::placeholder {
+  font-size: 12px;
+  color: #aaa8a8;
+}

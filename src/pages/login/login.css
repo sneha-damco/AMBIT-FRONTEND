@@ -1,0 +1,4 @@
+/* Hide Edge's native password reveal icon */
+input::-ms-reveal {
+  display: none;
+}
